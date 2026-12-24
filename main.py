@@ -28,7 +28,7 @@ elif DATABASE_URL.startswith("postgresql://"):
 
 connect_args = {"check_same_thread": False} if DATABASE_URL.startswith("sqlite") else {}
 engine = create_engine(DATABASE_URL, connect_args=connect_args)
-print("Database in use:", engine.url.get_backend_name())
+
 
 def get_session():
     with Session(engine) as session:
