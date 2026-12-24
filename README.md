@@ -192,6 +192,3 @@ python -m pytest -v
 - A frontend that uses the API
 - Rate limiting on the login route
 
-## License
-
-Add a license of your choice (for example MIT) before sharing the project publicly.
